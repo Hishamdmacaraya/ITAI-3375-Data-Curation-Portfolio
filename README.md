@@ -47,7 +47,7 @@ The purpose of this portfolio is to demonstrate not only technical knowledge but
 ## Table of Contents
 
 | Portfolio Artifact | Description | 
-|---|---|---|
+|---|---|
 | Healthcare Data Curation | Nursing quality and clinical outcomes | 
 | Dataset Acquisition and Appraisal | Dataset selection and evaluation |
 | Data Quality and Cleaning | Selected technical labs | 
